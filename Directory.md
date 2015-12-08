@@ -89,6 +89,7 @@ The contents of this directory can be placed anywhere in your local file system.
 | 2014/14-10 | yxu | Makahiki STE 2014 |
 | 2014/14-11 | negrashov | OPQBox MS final project report |
 | 2015/15-01 | johnson | NSF CyberSEES power quality |
+| 2015/15-02 | johnson | WattDepot Journal article |
 
 
 ## trunk/texmf
