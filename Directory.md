@@ -90,6 +90,8 @@ The contents of this directory can be placed anywhere in your local file system.
 | 2014/14-11 | negrashov | OPQBox MS final project report |
 | 2015/15-01 | johnson | NSF CyberSEES power quality |
 | 2015/15-02 | johnson | WattDepot Journal article |
+| 2015/15-03 | johnson | Athletic Software Engineering, IEEE Software |
+| 2015/16-01 | johnson | Athletic Software Engineering, CSEET 2016 |
 
 
 ## trunk/texmf
