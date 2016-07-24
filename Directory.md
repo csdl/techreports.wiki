@@ -91,7 +91,9 @@ The contents of this directory can be placed anywhere in your local file system.
 | 2015/15-01 | johnson | NSF CyberSEES power quality |
 | 2015/15-02 | johnson | WattDepot Journal article |
 | 2015/15-03 | johnson | Athletic Software Engineering, IEEE Software |
-| 2015/16-01 | johnson | Athletic Software Engineering, CSEET 2016 |
+| 2016/16-01 | johnson | Athletic Software Engineering, CSEET 2016 |
+| 2016/16-02 | johnson | Open Power Quality: An open source framework for power quality collection, analysis, visualization, and privacy, ISGT 2016 |
+| 2016/16-03 | johnson | Design and evaluation of the Makahiki open source serious game framework for sustainability education |
 
 
 ## trunk/texmf
