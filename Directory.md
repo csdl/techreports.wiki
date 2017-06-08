@@ -96,6 +96,8 @@ The contents of this directory can be placed anywhere in your local file system.
 | 2016/16-03 | johnson | Design and evaluation of the Makahiki open source serious game framework for sustainability education |
 | 2017/17-01 | Christe | Data Management Lit Review |
 | 2017/17-02 | Negrashov | Compressed sensing Lit Review |
+| 2017/17-03 | Christe et al | IEEE Cyber 2017 |
+| 2017/17-04 | Senin | GrammarViz 3.0 |
 
 
 ## trunk/texmf
